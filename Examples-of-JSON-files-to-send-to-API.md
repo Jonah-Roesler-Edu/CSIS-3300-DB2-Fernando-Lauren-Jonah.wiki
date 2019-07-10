@@ -27,3 +27,11 @@
     "personType": "Buyer",
     "password": ""
 }
+
+# Search Properties
+
+{
+"propertyPurpose":"Sell",
+"numberOfBed": 3,
+"propertyType": "Condo"
+}
