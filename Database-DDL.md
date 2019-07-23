@@ -1,9 +1,8 @@
 Database DDL
 
 	
-    create database HouseRental;
-
-	use HouseRental;
+    CREATE DATABASE IF NOT EXISTS HouseRental;
+    USE HouseRental;
 
 	create table PERSON (
 		personID INT,
@@ -13,6 +12,13 @@ Database DDL
 		phoneNumber VARCHAR(50),
 		personType VARCHAR(5),
 		PRIMARY KEY (personID)
+	);
+
+    	create table AGENT (
+		personID INT,
+		credentialNumber VARCHAR(50),
+		PRIMARY KEY (personID),
+		FOREIGN KEY (personID) REFERENCES PERSON(personID)
 	);
 
 	create table PROPERTY (
@@ -34,29 +40,21 @@ Database DDL
 		propertyPurpose VARCHAR(4),
 		agentID INT,
 		PRIMARY KEY (propertyID),
-		FOREIGN KEY (personID) REFERENCES PERSON,
-		FOREIGN KEY (agentID) REFERENCES AGENT
-
+        FOREIGN KEY (personID) REFERENCES PERSON(personID),
+        FOREIGN KEY (agentID) REFERENCES AGENT(personID)
 	);
 
 	create table BUYER_TENANT (
 		personID INT,
 		budget VARCHAR(50),
 		PRIMARY KEY (personID),
-		FOREIGN KEY (personID) REFERENCES PERSON
-	);
-
-	create table AGENT (
-		personID INT,
-		credentialNumber VARCHAR(50),
-		PRIMARY KEY (personID),
-		FOREIGN KEY (personID) REFERENCES PERSON
+        FOREIGN KEY (personID) REFERENCES PERSON(personID)
 	);
 
 	create table PICTURES (
 		pictureID INT,
 		pictureURL VARCHAR(50),
-		propertyID INT,
+		propertyID VARCHAR(50),
 		PRIMARY KEY (pictureID),
-		FOREIGN KEY (propertyID) REFERENCES PROPERTY
+        FOREIGN KEY (propertyID) REFERENCES PROPERTY(propertyID)
 	);
