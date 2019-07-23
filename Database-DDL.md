@@ -1,15 +1,15 @@
 create database HouseRental;
 
-Use HouseRental;
+use HouseRental;
 
 create table PERSON (
-	personID INT AUTO_INCREMENT,
+	personID INT,
 	firstName VARCHAR(50),
 	lastName VARCHAR(50),
 	email VARCHAR(50),
 	phoneNumber VARCHAR(50),
 	personType VARCHAR(5),
- 	PRIMARY KEY (personID)
+	PRIMARY KEY (personID)
 );
 
 create table PROPERTY (
@@ -30,24 +30,30 @@ create table PROPERTY (
 	price VARCHAR(50),
 	propertyPurpose VARCHAR(4),
 	agentID INT,
-PRIMARY KEY (propertyID)
+	PRIMARY KEY (propertyID),
+	FOREIGN KEY (personID) REFERENCES PERSON,
+	FOREIGN KEY (agentID) REFERENCES AGENT
+
 );
 
 create table BUYER_TENANT (
 	personID INT,
 	budget VARCHAR(50),
-	PRIMARY KEY (personID)
+	PRIMARY KEY (personID),
+	FOREIGN KEY (personID) REFERENCES PERSON
 );
 
 create table AGENT (
 	personID INT,
 	credentialNumber VARCHAR(50),
-	PRIMARY KEY (personID)
+	PRIMARY KEY (personID),
+	FOREIGN KEY (personID) REFERENCES PERSON
 );
 
 create table PICTURES (
-	pictureID INT AUTO_INCREMENT,
+	pictureID INT,
 	pictureURL VARCHAR(50),
 	propertyID INT,
-	PRIMARY KEY (pictureID)
+	PRIMARY KEY (pictureID),
+	FOREIGN KEY (propertyID) REFERENCES PROPERTY
 );
