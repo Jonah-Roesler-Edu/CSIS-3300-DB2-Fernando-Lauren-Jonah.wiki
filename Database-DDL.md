@@ -14,7 +14,7 @@ Database DDL
 		PRIMARY KEY (personID)
 	);
 
-    	create table AGENT (
+    create table AGENT (
 		personID INT,
 		credentialNumber VARCHAR(50),
 		PRIMARY KEY (personID),
