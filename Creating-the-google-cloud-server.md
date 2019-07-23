@@ -11,7 +11,7 @@ Instructions for starting
     1. Start VM
 1. Inside VM console
     1. sudo apt-get install apache2
-    1. sudo apt-get install mysql
+    1. sudo apt-get install mysql-server
     1. sudo apt-get install nodejs
     1. sudo apt-get install npm
     1. (nodejs and npm May not work, use this instead if it has broken dependencies)
@@ -21,7 +21,7 @@ Instructions for starting
     1. Test if things are installed
         1. node --version
         1. npm --version
-        1. apache2 --version
+        1. apache2 -version
         1. mysql --version 
 1. Access mysql (will show up as MariaDB, if it shows up as “mysql” then that is fine too)
     1. Mysql -u root -p
