@@ -5,7 +5,7 @@ Database DDL
     USE HouseRental;
 
 	create table PERSON (
-		personID INT,
+		personID INT AUTO_INCREMENT,
 		firstName VARCHAR(50),
 		lastName VARCHAR(50),
 		email VARCHAR(50),
