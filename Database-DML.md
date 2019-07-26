@@ -2,14 +2,14 @@ Database DDL
 
     use HouseRental;
 
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1179, 'Maje', 'MacNeely', 'mmacneely2@surveymonkey.com', '583-411-3465', 'Buyer');
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1863, 'Meghan', 'Lufkin', 'mlufkin6@twitter.com', '919-517-9121', 'Buyer');
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (2097, 'Currie', 'Aldwich', 'caldwich7@canalblog.com', '239-156-8766', 'Buyer');    
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1056, 'Merline', 'Unger', 'munger9@bigcartel.com', '278-110-6488', 'Buyer');
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1068, 'Pegeen', 'Dethloff', 'pdethloffa@etsy.com', '498-956-8455', 'Buyer');
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1028, 'Ricoriki', 'Hirsch', 'rhirschc@youku.com', '767-236-1354', 'Buyer');
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1111, 'Ryley', 'Cristofano', 'rcristofanod@icq.com', '284-955-2341', 'Buyer');
-    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (2068, 'Northrup', 'Oby', 'nobye@archive.org', '620-495-9363', 'Buyer');
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1179, 'Maje', 'MacNeely', 'mmacneely2@surveymonkey.com', '583-411-3465', 'Seller');
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1863, 'Meghan', 'Lufkin', 'mlufkin6@twitter.com', '919-517-9121', 'Seller');
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (2097, 'Currie', 'Aldwich', 'caldwich7@canalblog.com', '239-156-8766', 'Seller');    
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1056, 'Merline', 'Unger', 'munger9@bigcartel.com', '278-110-6488', 'Seller');
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1068, 'Pegeen', 'Dethloff', 'pdethloffa@etsy.com', '498-956-8455', 'Seller');
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1028, 'Ricoriki', 'Hirsch', 'rhirschc@youku.com', '767-236-1354', 'Seller');
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1111, 'Ryley', 'Cristofano', 'rcristofanod@icq.com', '284-955-2341', 'Seller');
+    insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (2068, 'Northrup', 'Oby', 'nobye@archive.org', '620-495-9363', 'Seller');
 
     insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1788, 'Newton', 'Vaudre', 'nvaudre0@sourceforge.net', '956-330-6368', 'Agent');
     insert into PERSON (personID, firstName, lastName, email, phoneNumber, personType) values (1415, 'Aldo', 'Fawcitt', 'afawcitt1@studiopress.com', '499-153-8551', 'Agent');
