@@ -10,7 +10,7 @@ Database DDL
 		lastName VARCHAR(50),
 		email VARCHAR(50),
 		phoneNumber VARCHAR(50),
-		personType VARCHAR(5),
+		personType VARCHAR(10),
 		PRIMARY KEY (personID)
 	);
 
@@ -26,7 +26,7 @@ Database DDL
 		personID INT,
 		address VARCHAR(50),
 		postalCode VARCHAR(50),
-		city VARCHAR(9),
+		city VARCHAR(20),
 		province VARCHAR(16),
 		numberOfBed INT,
 		propertyType VARCHAR(14),
