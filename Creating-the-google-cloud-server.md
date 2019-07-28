@@ -60,3 +60,49 @@ Instructions for starting
     1. `npm install`
     1. `sudo npm start`
 1. It should be working!
+
+
+EDIT: IT MAY NOT BE WORKING
+
+I am not sure why but my Node/mysql gives an error when trying to connect with the new user/password located in the app.js file.
+
+    code: 'ER_NOT_SUPPORTED_AUTH_MODE',
+    errno: 1251,
+    sqlMessage:'Client does not support authentication protocol requested by server; consider upgrading MariaDB client',
+    sqlState: '08004',
+    fatal: true }
+    failed connection to mysql
+
+This error persists even after: 
+1. changing the root user to have the correct password
+1. sudo apt-get upgrade mysql-server
+To solve this problem on my machine i switched it back to using 'dev'@'localhost' instead of 'root'@'localhost'
+
+I did it with this
+1. cd /var/www/html/server
+1. sudo vi app.js
+
+you will see the app.js page brought up
+
+    // Connection with MySql
+    var db = mysql.createConnection({
+      host: "localhost", //'eunocontrole.com',
+      port: 3306,
+      user: "root", //"dev", // "eunoc863_dev", //
+      password: "TT7HKK3hF2WmQL", //,"dev123", //
+      database: "HouseRental" // "eunoc863_HouseRental" //
+    });
+
+"root" and "TT7HKK3hF2WmQL" must be changed to "dev" and "dev123".
+
+    // Connection with MySql
+    //Here I commented out root and TT7HKK3hF2WmQL and replaced with dev and dev123
+    var db = mysql.createConnection({
+      host: "localhost", //'eunocontrole.com',
+      port: 3306,
+      user: "dev", //"root", // "eunoc863_dev", //
+      password: "dev123", //"TT7HKK3hF2WmQL", //,
+      database: "HouseRental" // "eunoc863_HouseRental" //
+    });
+
+after this it should operate correctly, however it is a temporary fix as I need to find out how to use root user
